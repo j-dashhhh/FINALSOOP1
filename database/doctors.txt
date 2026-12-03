@@ -1,0 +1,4 @@
+D1|Dr. Kelly Santos|General Medicine|Mon-Fri, 9:00 AM-5:00 PM
+D2|Dr. Andrea Cruz|Pediatrics|Mon-Sat, 10:00 AM-4:00 PM
+D3|Dr. Miguel Reyes|Dentistry|Tue-Sat, 9:00 AM-3:00 PM
+D4|Dr. Jenson Dhale|Cardiologist|Mon - Sat. 12:00 NN - 6:00 PM

@@ -1,0 +1,2 @@
+admin|admin123|ADMIN
+j.dash|123456|PATIENT
